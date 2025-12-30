@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Book Cover Generator</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Book Cover Generator</h2>
+
+<div class="form">
+  <label for="template">Choose Template:</label>
+  <select id="template" onchange="changeTemplate()">
+      <option value="">-- Select --</option>
+      <option value="template1.png">Template 1</option>
+      <option value="template2.png">Template 2</option>
+  </select>
+</div>
+
+<div class="form">
+  <input id="school" data-field="schoolname" placeholder="សាលារៀន" oninput="updateText()">
+  <input id="subject" data-field="subjectname" placeholder="មុខវិជ្ជា" oninput="updateText()">
+  <input id="student" data-field="studentname" placeholder="សិស្សឈ្មោះ" oninput="updateText()">
+  <input id="year" data-field="year" placeholder="ឆ្នាំសិក្សា" oninput="updateText()">
+</div>
+
+<div id="cover">
+  <img id="bg" src="" alt="Book Template">
+
+ <div id="schoolText" class="text" data-field="schoolname">
+    <div class="row">
+        <div class="label">សាលារៀន:</div>
+        <div class="value"></div>
+    </div>
+</div>
+
+<div id="subjectText" class="text" data-field="subjectname">
+    <div class="row">
+        <div class="label">មុខវិជ្ជា:</div>
+        <div class="value"></div>
+    </div>
+</div>
+
+<div id="studentText" class="text" data-field="studentname">
+    <div class="row">
+        <div class="label">សិស្ស:</div>
+        <div class="value"></div>
+    </div>
+</div>
+
+<div id="yearText" class="text" data-field="year">
+    <div class="row">
+        <div class="label">ឆ្នាំសិក្សា:</div>
+        <div class="value"></div>
+    </div>
+</div>
+
+</div>
+
+
+
+<div class="buttons">
+  <button onclick="saveTemplate()">💾 Save & Apply</button>
+  <button onclick="printCover()">🖨️ Print</button>
+</div>
+<div id="qr-scanner" style="width:300px; margin-top:20px;"></div>
+<div id="qrcode"></div>
+
+
+<script src="qr.js"></script>
+<script src="main.js"></script>
+<script src="https://unpkg.com/html5-qrcode/minified/html5-qrcode.min.js"></script>
+
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+</body>
+</html>

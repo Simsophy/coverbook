@@ -1,0 +1,78 @@
+body { font-family: 'Khmer OS', 'Khmer OS Content', 'Noto Sans', Arial, sans-serif;
+}
+ #cover img {
+    width: 100%;
+    height: 100%;
+  }
+#cover {
+    position: relative;
+    width: 500px;
+    height: 500px;
+    border: 1px solid #ccc;
+    margin-top: 20px;
+   font-family: 'Khmer OS', 'Khmer OS Content', 'Noto Sans', Arial, sans-serif;
+
+}
+.text {
+    position: absolute;
+   left: 60%;  
+    transform: translateX(-50%);
+    width: 70%;
+    font-family: 'Khmer OS', 'Noto Sans', Arial, sans-serif;
+    font-weight: bold;
+}
+
+/* Row container: align label & value on the baseline */
+.row {
+    display: flex;
+    align-items: baseline; /* crucial: aligns text baselines */
+    justify-content: flex-start;
+}
+
+/* Label: fixed width for vertical alignment */
+.label {
+    width: 120px;   /* same for all labels */
+    text-align: left;
+    line-height: 1.2em;
+}
+
+/* Value: wraps naturally, centered per line */
+.value {
+    display: inline-block;
+    text-align: center;
+    white-space: normal;
+    word-break: normal;
+    overflow-wrap: break-word;
+    line-height: 1.2em;
+    max-width: calc(100% - 150px); /* remaining space next to label */
+}
+.value span {
+    display: block;  /* ensures multi-line wraps correctly */
+}
+
+
+
+
+/* Equal vertical spacing */
+#schoolText { top: 80px; font-size: 25px; }
+#subjectText { top: 140px; font-size: 25px; }
+#studentText { top: 200px; font-size: 25px; }
+#yearText { top: 260px; font-size: 25px; }
+
+
+
+  .form input {
+    display: block;
+    margin: 5px 0;
+    width: 250px;
+    padding: 5px;
+   font-family: 'Khmer OS', 'Khmer OS Content', 'Noto Sans', Arial, sans-serif;
+;
+  }
+
+  .buttons button {
+    margin-right: 10px;
+    padding: 5px 10px;
+    font-family: 'Khmer OS', 'Khmer OS Content', 'Noto Sans', Arial, sans-serif;
+;
+  }
